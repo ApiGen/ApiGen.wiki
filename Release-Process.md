@@ -1,4 +1,4 @@
-The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be interpreted as described in [RFC 2119](http://www.ietf.org/rfc/rfc2119.txt).
+The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be interpreted as described in [RFC 2119](https://www.ietf.org/rfc/rfc2119.txt).
 
 
 # Beta (Stabilization)
@@ -13,7 +13,7 @@ The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "S
 
 * ApiGen follows [Semantic Versioning 2.0.0](http://semver.org/spec/v2.0.0.html)
 * A new stable release (X.Y+1.0) will be released after 2 months of stabilization
-* Stable releases will be made available at `http://github.com/apigen/apigen/releases/download/vX.Y.Z/apigen-X.Y.Z.phar
+* Stable releases will be made available at `https://github.com/apigen/apigen/releases/download/vX.Y.Z/apigen-X.Y.Z.phar
 * The latest stable release will be made available at `http://apigen.org/apigen.phar`
 
 
@@ -26,6 +26,6 @@ The support for a minor release series such as `4.0` SHOULD end when a new minor
 
 ## PHP Version Requirement
 
-A release series of ApiGen that is actively supported MUST be compatible with all versions of PHP that are [actively supported](http://php.net/supported-versions.php) by the PHP project.
+A release series of ApiGen that is actively supported MUST be compatible with all versions of PHP that are [actively supported](https://php.net/supported-versions.php) by the PHP project.
 
 The minimum required version of PHP MAY only be bumped in a new major release of ApiGen.
