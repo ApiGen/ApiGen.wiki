@@ -1,9 +1,6 @@
-# List of supported annotations 
-
-
 ## Custom
 
-- deprecated
+- [@deprecated](deprecated)
 - category
 - package
 - subpackage
