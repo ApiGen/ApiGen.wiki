@@ -1,0 +1,3 @@
+# Supported annotations
+
+- [@deprecated](deprecated)
