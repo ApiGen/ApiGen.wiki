@@ -13,7 +13,6 @@
 - uses
 - link
 - internal
-- example
 - tutorial
 - todo
 
