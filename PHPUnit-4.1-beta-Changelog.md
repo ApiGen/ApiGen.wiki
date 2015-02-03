@@ -1,5 +1,7 @@
 ## New Features
 
+https://github.com/ApiGen/ApiGen/issues/523
+
 - [#539] AnnotationGroupsGenerator added - generate page that collect all elements with named annotation
   - before: 
     `--todo --deprecated`
