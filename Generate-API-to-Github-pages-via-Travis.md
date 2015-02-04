@@ -53,12 +53,12 @@ git config --global user.name "Travis"
 
 # Add branch
 git init
-git remote add origin https://${GH_TOKEN}@github.com/ApiGen/api.git > /dev/null
+git remote add origin https://${GH_TOKEN}@github.com/<user>/<repository>.git > /dev/null
 git checkout -B gh-pages
 
 # Push generated files
 git add .
-git commit -m "Api updated"
+git commit -m "API updated"
 git push origin gh-pages -fq > /dev/null
 ```
 
