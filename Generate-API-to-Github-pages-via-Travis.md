@@ -3,14 +3,14 @@ When you need up-to-date public docs, using ApiGen manually is not really way to
 Note: This tutorial is based on [Sharing Travis-CI generated files](http://sleepycoders.blogspot.cz/2013/03/sharing-travis-ci-generated-files.html). So if you need deeper explanation of some steps, got check it.
 
 
-# 1. Create repo for Github pages
+## 1. Create repo for Github pages
 
 [Github Pages](https://pages.github.com/) allows us to host website in Github repository and makes it available via url. 
 
 Let's say we want to have our api available at https://apigen.github.io/api. To do that, we create new `api` repository. Github looks for `gh-pages` branch and displays it's content if found, so we create `gh-pages` branch.
 
 
-# 2. Setup access for Travis
+## 2. Setup access for Travis
 
 Let's move to local repository we want to generate API for. First, we need to get token to authorize: 
 
@@ -35,7 +35,7 @@ after_script:
 ```
 
 
-# 3. Finally, add script for generating 
+## 3. Finally, add script for generating 
 
 Create `generate-api.sh` with following content:
 
@@ -75,7 +75,7 @@ You can limit script running to your needs, run only when tag is added etc.
 This process takes ~20 s for ApiGen/ApiGen including pushing, so it's pretty fast.
 
 
-# Real use case examples
+## Real use case examples
 
 - 1. [apigen.github.io/api](https://apigen.github.io/api), that points to [ApiGen/api](https://github.com/ApiGen/api) repository.
   - You can add your domain as you can see, but that optional.
