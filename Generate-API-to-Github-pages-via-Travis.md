@@ -79,5 +79,5 @@ This process takes ~20 s for ApiGen/ApiGen including pushing, so it's pretty fas
 
 - 1. [apigen.github.io/api](https://apigen.github.io/api), that points to [ApiGen/api](https://github.com/ApiGen/api) repository.
   - You can add your domain as you can see, but that optional.
-- 2. [ApiGen/ApiGen/.travis.yml](https://github.com/ApiGen/ApiGen/.travis.yml)
-- 3. [ApiGen/ApiGen/generate-api.sh](https://github.com/ApiGen/ApiGen/generate-api.sh)
+- 2. [ApiGen/ApiGen/.travis.yml](https://github.com/ApiGen/ApiGen/blob/master/.travis.yml)
+- 3. [ApiGen/ApiGen/generate-api.sh](https://github.com/ApiGen/ApiGen/blob/master/generate-api.sh)
