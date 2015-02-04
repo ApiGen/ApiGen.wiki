@@ -1,3 +1,3 @@
 ## Tutorials
 
-- [Generate API to Github pages via Travis](api-github-pages)
+- [Generate API to Github pages via Travis]
