@@ -27,11 +27,11 @@ travis encrypt -r <user>/<repository> GH_TOKEN=<token> --add env.global
 
 If you open `.travis.yml`, you'll see *secure* value was added with safely hashed token.
 
-Now we can trigger our script. We want to run it just once for the whole build set, so we limit to PHP 5.6:
+Now we can trigger our script. We want to run it just once for the whole build set on success, only on master, so we limit to PHP 5.6, with branch as `master` and not a pull request:
 
 ```sh
-after_script:
-  - if [ $TRAVIS_PHP_VERSION = '5.6' ]; then sh generate-api.sh; fi
+after_success:
+  - if  [ $TRAVIS_PHP_VERSION = '5.6' ] && [ $TRAVIS_BRANCH = 'master' ] && [ $TRAVIS_PULL_REQUEST = 'false' ]; then sh generate-api.sh; fi
 ```
 
 
