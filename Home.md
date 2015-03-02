@@ -1,7 +1,7 @@
 ## Installation
 
-- [Installation on *nix]
-- [Installation on Windows]
+- [On *nix](installation-on-unix)
+- [On Windows](installation-on-windows)
 
 
 ## Tutorials
