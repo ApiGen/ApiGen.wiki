@@ -1,4 +1,4 @@
-# Installation on *nix
+# Installation on unix
 
 After [downloading phar file](apigen.org), move it to your `PATH`, so you can access it globally.
 
