@@ -1,3 +1,5 @@
+Latest official source is [PSR-5](https://github.com/phpDocumentor/fig-standards/blob/master/proposed/phpdoc.md) [WIP at the moment].
+
 ## Custom
 
 - [@deprecated](deprecated)
