@@ -27,5 +27,3 @@ The support for a minor release series such as `4.0` SHOULD end when a new minor
 ## PHP Version Requirement
 
 A release series of ApiGen that is actively supported MUST be compatible with all versions of PHP that are [actively supported](https://php.net/supported-versions.php) by the PHP project.
-
-The minimum required version of PHP MAY only be bumped in a new major release of ApiGen.
