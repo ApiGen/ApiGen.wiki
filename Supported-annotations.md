@@ -3,7 +3,6 @@ Latest official source is [PSR-5](https://github.com/phpDocumentor/fig-standards
 ## Custom
 
 - [@deprecated](deprecated)
-- category
 - package
 - subpackage
 - copyright
@@ -13,9 +12,7 @@ Latest official source is [PSR-5](https://github.com/phpDocumentor/fig-standards
 - since
 - see
 - uses
-- link
 - internal
-- tutorial
 - todo
 
 
