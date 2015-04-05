@@ -1,18 +1,10 @@
 The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be interpreted as described in [RFC 2119](https://www.ietf.org/rfc/rfc2119.txt).
 
 
-# Beta (Stabilization)
-
-* New features must be developed in feature branches
-* When a feature is ready, the respective feature branch will be merged to the `master` branch
-* A new release branch is created every 2 months
-* Nightly builds from the current beta branch will be made available at `http://apigen.org/apigen-beta.phar`
-
-
 # Stable Release
 
 * ApiGen follows [Semantic Versioning 2.0.0](http://semver.org/spec/v2.0.0.html)
-* A new stable release (X.Y+1.0) will be released after 2 months of stabilization
+* A new stable release (X.Y+1.0) will be released every 2 months.
 * Stable releases will be made available at `https://github.com/apigen/apigen/releases/download/vX.Y.Z/apigen-X.Y.Z.phar`
 * The latest stable release will be made available at `http://apigen.org/apigen.phar`
 
