@@ -64,7 +64,7 @@ git push origin gh-pages -fq > /dev/null
 
 Note: */dev/null* is used to suppress any info output, that could reveal our token. 
 
-And that's it. Now you API doc is available at `<yourname>.githug.io/api` up-to-date with every commit.
+And that's it. Now you API doc is available at `<yourname>.github.io/api` up-to-date with every commit.
 
 Pretty cool, huh?
 
