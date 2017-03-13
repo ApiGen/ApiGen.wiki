@@ -1,4 +1,4 @@
-# Configuration `5.1` (@todo: move to README)
+# Configuration `5.*-dev` (@todo: move to README)
 
 Please review, confirm and extend/add to this page as requested by [Issue #759](https://github.com/ApiGen/ApiGen/issues/759)
 
