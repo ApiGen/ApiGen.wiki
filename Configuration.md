@@ -34,8 +34,6 @@ _Google Analytics tracking code_
 ### Option: `googleCseId`
 _Google Custom Search ID_
 
-### Option: `groups`
-
 ### Option: `internal` boolean
 _Generate documentation for elements marked as internal and display internal documentation parts_
 
@@ -43,9 +41,6 @@ _Generate documentation for elements marked as internal and display internal doc
 _Main project name prefix_
 
 ### Option: `noSourceCode`
-
-### Option: `php` boolean
-_Generate documentation for PHP internal classes_
 
 ### Option: `skipDocPath`
 _Don't generate documentation for classes from file or directory with this mask_
